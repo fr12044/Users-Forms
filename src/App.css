@@ -1,0 +1,74 @@
+.App {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.app__container {
+  display: grid;
+  gap: 20px;
+  width: 700px;
+}
+
+.app__title {
+  margin: 0;
+  text-align: center;
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #cccccc;
+}
+
+.form__group {
+  display: grid;
+  gap: 6px;
+}
+
+.form__input {
+  padding: 10px;
+  border: 1px solid #999999;
+  font-size: 16px;
+}
+
+.form__button {
+  padding: 10px;
+  border: 1px solid #333333;
+  background: #f0f0f0;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.form__error {
+  margin: 0;
+  color: red;
+  font-size: 14px;
+}
+
+.search {
+  display: grid;
+}
+
+.search__input {
+  padding: 10px;
+  border: 1px solid #999999;
+  font-size: 16px;
+}
+
+.users {
+  display: grid;
+  gap: 12px;
+}
+
+.users__card {
+  display: grid;
+  gap: 6px;
+  padding: 14px;
+  border: 1px solid #cccccc;
+}
+
+.users__text {
+  margin: 0;
+}
